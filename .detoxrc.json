@@ -1,0 +1,29 @@
+{
+  "testRunner": {
+    "args": {
+      "runnerConfig": "e2e/jest.config.js"
+    }
+  },
+  "apps": {
+    "ios": {
+      "type": "ios.app",
+      "binaryPath": "ios/build/Build/Products/Release-iphonesimulator/minderaEats.app",
+      "build": "xcodebuild -workspace ios/minderaEats.xcworkspace -scheme minderaEats -configuration Release -sdk iphonesimulator -derivedDataPath ios/build"
+    }
+  },
+  "devices": {
+    "simulator": {
+      "type": "ios.simulator",
+      "device": {
+        "type": "iPhone 14"
+      }
+    }
+  },
+  "configurations": {
+    "ios": {
+      "device": "simulator",
+      "app": "ios"
+    }
+  }
+}
+
